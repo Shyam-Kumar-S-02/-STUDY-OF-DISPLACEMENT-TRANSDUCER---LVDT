@@ -1,31 +1,51 @@
-# -STUDY-OF-DISPLACEMENT-TRANSDUCER---LVDT
-
-AIM
-To study the operation of LVDT- Linear Variable Differential Transformer
-OBJECTIVE:
-1. To study the basic principle of LVDT.
-2. Study of signal conditioning circuit.
-3. Study of LVDT as transducer.
-
-Apparatus Required
-<img width="620" height="167" alt="image" src="https://github.com/user-attachments/assets/6fb40928-c719-4422-8968-c8c13cffcb7f" />
+# CHARACTERISTICS-OF-PN-JUNCTION-DIODE
+AIM:
+Study of semiconductor diode characteristics under forward and reverse bias
+condition.
+COMPONENTS REQUIRED:
+S.NO COMPONENTS RANGE TYPE QUANTITY
+1. Regulated dual power supply (RPS) (0 – 30 V) 1
+2. Ammeter (0 – 30)
+mA
+MC 1
+3. voltmeter (0-1) V,
+(0-300) V
+MC
+MC
+1
+1
+4. Diode 1N4007 1
+5. Bread board 1
+6. Single strand connecting wires few
 
 Circuit Diagram:
-
-<img width="584" height="418" alt="image" src="https://github.com/user-attachments/assets/2b7e3166-0b3e-49d0-84cf-8a8d64cb3c7a" />
+<img width="595" height="545" alt="image" src="https://github.com/user-attachments/assets/fa186dab-2ec5-428f-8f3c-c8d8ad319086" />
 
 PROCEDURE:
-1. The trainer is switched and power supply is checked for +12V and -12Vwith the help
-of multi meter.
-2. The trainer is switched off and connections are made as per the patching diagram.
-3. The LVDT is connected in the kit through connector provided in the circuit.
-4. The displacement of LVDT is kept at one end by using screw guage.
-5. The trainer is switched on and the output DC voltage is measured using multimeter by
-connecting it across DC output + and – respectively.
-6. The displacement is varied with the help of screw gauge and the corresponding output
-voltages are noted down.
-7. The screw gauge is adjusted for maximum displacement and then stopped.
-8. A graph between displacement and output voltage is drawn.
+
+i. Forward Bias condition
+1. Connect the circuit as per the given circuit diagram shown in figure:1
+2. Vary the power supply voltage in such a way that the voltmeter reading is 0.1V.
+Note the corresponding current reading in Ammeter.
+3. Repeat step-2 by increasing the voltage in steps of 0.1V, till 1.0V.
+4. Plot a graph taking voltage (V) on X axis and current (I) on Y axis.
+   
+ii. Reverse bias condition
+1. Connect the circuit as per the circuit diagram shown in figure:2
+2. Vary the power supply voltage in such a way that the volt meter reading is 1V.
+Note the corresponding current reading in Ammeter.
+3. Repeat step-2 by increasing the voltage in steps of 1V, till 20V.
+4. Plot a graph taking the voltage (V) on X-axis and current (I) on Y-axis
+Tabulation :
+<img width="576" height="539" alt="image" src="https://github.com/user-attachments/assets/59f152e2-8cf5-4e51-a31a-79092155ffcb" />
+<img width="587" height="546" alt="image" src="https://github.com/user-attachments/assets/0c11b7ff-f011-44da-9d4a-b685b9724ece" />
+
+
+Model Graph:
+<img width="436" height="280" alt="image" src="https://github.com/user-attachments/assets/35837165-c967-457c-aadf-efd2dfd31abc" />
+
+
+Result:
 
 
 <img width="575" height="457" alt="image" src="https://github.com/user-attachments/assets/99a3dafe-99f5-4b37-ba07-2c82b84cb5bd" />
